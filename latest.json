@@ -1,15 +1,15 @@
 {
-  "version": "0.15.3",
-  "bridge": "0.7.3",
-  "loader": "1.8.57",
-  "asset": "ZCSDKRuntime_v0.15.3.zip",
-  "url": "https://github.com/EnvianMods/ZCSDK-Runtime-Release/releases/download/v0.15.3/ZCSDKRuntime_v0.15.3.zip",
-  "published": "2026-11-24T12:03:48Z",
+  "version": "0.15.5",
+  "bridge": "0.7.4",
+  "loader": "1.8.59",
+  "asset": "ZCSDKRuntime_v0.15.5.zip",
+  "url": "https://github.com/EnvianMods/ZCSDK-Runtime-Release/releases/download/v0.15.5/ZCSDKRuntime_v0.15.5.zip",
+  "published": "2026-12-24T13:18:22Z",
   "source": "Zero Company Mod SDK — tools/ue4ss-bridge + tools/ue4ss-loader (tools/publish-runtime.py)",
-  "sha256": "26703c414bdbf95b6d5245572e8d6e9c2d278a77f7db8173e0da2cffc459dbcf",
-  "size": 398686,
-  "manualAsset": "ZCSDKRuntime_v0.15.3_manual.zip",
-  "manualUrl": "https://github.com/EnvianMods/ZCSDK-Runtime-Release/releases/download/v0.15.3/ZCSDKRuntime_v0.15.3_manual.zip",
-  "manualSha256": "f283fcdbfed58999318607d3f9ad119675d8cdd23b41c4e38727dc92fbc9099b",
-  "manualSize": 399340
+  "sha256": "b125c52b5932dd0447256f627fd1ab6d63f86eb4d16c2ce4ebe6355fef202fca",
+  "size": 411827,
+  "manualAsset": "ZCSDKRuntime_v0.15.5_manual.zip",
+  "manualUrl": "https://github.com/EnvianMods/ZCSDK-Runtime-Release/releases/download/v0.15.5/ZCSDKRuntime_v0.15.5_manual.zip",
+  "manualSha256": "007c2999c84cb01595afa339e1bff2d33ec3fdb2e10989b59303015db748c09d",
+  "manualSize": 412481
 }
